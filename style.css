@@ -1,0 +1,160 @@
+/*Boiler plate code*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #2a6370;
+    background-image: url("./Backg_img.jpg");
+    
+}
+/*upto this, except background-color*/
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    padding-bottom: 15px;
+    padding-top: 3px;
+}
+h1{
+    font-size: 38px;
+    border: 4mm ridge #dc733299;
+    display: inline-block;
+    padding: 2px;
+    color: #0c0e10;
+    background-color: #eb6a0e;
+}
+main{
+    height: 85%;
+    display: flex; /*All Elements inside 'main' container(info,board) will be arranged side by side*/
+    flex-direction: column;
+}
+.info{
+    font-size:35px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    color: #121416;
+    padding-top: 40px;
+}
+.record{
+    margin-left: 50px;
+    margin-right: 50px;
+    border:  solid 2px #000000;
+    padding: 5px;
+    background-color: #c5cf4e;
+}
+.btn{
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 5px;
+    font-size:35px;
+    font-style: italic;
+    font-weight: bold;
+    cursor:grab;
+    background-color: #ecf2ac;
+    color: #150f0f;
+}
+.btn:hover {
+  background-color: #04AA6D;
+  color: #150f0f;
+}
+.board{
+    margin-top: 40px;
+    margin-left: 450px;
+    margin-right: 450px;
+    border: 2px solid #000000;
+    flex-grow: 1; /*The board class will get chance to grow itself*/
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(30px,1fr));
+    grid-template-rows: repeat(auto-fill,minmax(30px,1fr));
+    background-color: #dadce4a5;
+}
+.block{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid #000000; */
+}
+.food1{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid #aeb4a0; */
+    border-radius: 50%;
+    background-color: #863434;
+    background-image: url("./Pixel\ Art\ Portrait\ of\ Narendra\ Modi.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.food2{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid #aeb4a0; */
+    border-radius: 50%;
+    background-color: #863434;
+    background-image: url("./Mamata.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.food3{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid #aeb4a0; */
+    border-radius: 50%;
+    background-color: #863434;
+    background-image: url("./Amitabh.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.food4{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid #aeb4a0; */
+    border-radius: 50%;
+    background-color: #863434;
+    background-image: url("./Ravi.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.food5{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid #aeb4a0; */
+    border-radius: 50%;
+    background-color: #863434;
+    background-image: url("./Sallu.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.food6{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid #aeb4a0; */
+    border-radius: 50%;
+    background-color: #863434;
+    background-image: url("./Vidyut.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.snake{
+    height: 30px;
+    width: 30px;
+    /* border: 2px solid #b7b0b0; */
+    border-radius: 50%;
+    background-color: #2c891e;
+    background-image: url("Pixelated\ Furious\ Portrait\ Avatar.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.button{
+    display: inline-block;
+}
